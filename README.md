@@ -119,6 +119,10 @@ After validation, remove `-TestSubscription` to return to the full inventory.
 
 By default, the script suppresses `Az.Monitor` breaking-change warnings only in the current PowerShell process by using `Update-AzConfig -DisplayBreakingChangeWarning $false -AppliesTo Az.Monitor -Scope Process`. This does not change the user's global Azure PowerShell configuration. To display the warnings, run the script with `-ShowAzBreakingChangeWarnings`.
 
+## Report Sample
+
+![observability-sample](./images/observability-sample.png)
+
 ## Changelog
 
 ### v0.3.3
