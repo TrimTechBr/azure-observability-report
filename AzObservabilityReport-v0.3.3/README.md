@@ -196,3 +196,20 @@ By default, the script suppresses `Az.Monitor` breaking-change warnings only in 
 ### v0.1.1
 
 - Fixed Azure Resource Graph pagination so it does not send `-Skip 0`.
+
+
+## v0.3.3-modernized notes
+
+This package keeps the original multi-page structure and PowerShell collection logic, but modernizes the generated HTML output:
+
+- modernized sidebar and visual layout;
+- categorized navigation with submenus;
+- richer CSS for cards, tables, topology and dashboards;
+- multi-select dropdown filters for report tables;
+- improved search and filter experience without changing the inventory workflow.
+
+The main execution entry point remains:
+
+```powershell
+.\Invoke-AzObservabilityReport.ps1
+```
